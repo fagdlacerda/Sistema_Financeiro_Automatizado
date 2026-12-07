@@ -14,7 +14,7 @@ O acesso automático ao gravador ainda não foi testado (o modelo não foi ident
 
 ## Decisão
 
-1. **A parte de visão computacional começa antes do financeiro**, como um módulo próprio (`visao/`), separado do backend, como a ADR 0001 já previa para o serviço de vídeo.
+1. **A parte de visão computacional começa antes do financeiro**, num repositório próprio, o [TruckML](https://github.com/fagdlacerda/TruckML), separado do backend, como a ADR 0001 já previa para o serviço de vídeo.
 2. **Começa por imagens paradas, não por vídeo.** Cada exemplo é uma imagem da câmera de saída, rotulada à mão. Vídeo vira "extrair imagens de um vídeo" depois, quando o acesso ao gravador estiver resolvido.
 3. **A primeira entrega não fala com o backend.** Ela é um pipeline offline: entra uma pasta de imagens, sai uma resposta por imagem, com métricas de acerto. A integração com a API (criar cargas pendentes) fica para quando o financeiro existir.
 
@@ -27,7 +27,7 @@ O acesso automático ao gravador ainda não foi testado (o modelo não foi ident
 ## Consequências
 
 - O financeiro (v1 do PRD) é adiado. A planilha continua sendo usada até lá.
-- A visão começa sem dados reais garantidos. A origem das imagens ainda está em aberto (snapshots da câmera ou fotos de celular), e isso afeta a validade dos resultados (ver *domain shift* em `docs/visao/aprendizado.md`).
+- A visão começa sem dados reais garantidos. A origem das imagens ainda está em aberto (snapshots da câmera ou fotos de celular), e isso afeta a validade dos resultados (ver *domain shift* no caderno de aprendizado do TruckML).
 - Os rótulos usam os mesmos tipos de caminhão da tabela de preços (US-05): toco, truck, bitruck e carreta. Assim, o resultado da visão conversa com o financeiro quando ele existir.
 - O PRD e o planejamento precisam ser atualizados se esta ADR for aceita.
-- A definição do problema fica em `docs/visao/01-definicao-do-problema.md`.
+- A definição do problema, as métricas e as decisões de ML ficam no repositório do TruckML.

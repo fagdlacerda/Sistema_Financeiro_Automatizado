@@ -31,7 +31,7 @@ As decisões e as alternativas consideradas estão registradas em [`docs/adr/`](
 | [06 — Arquitetura](docs/06-arquitetura.md) | Visão geral, contrato da API, segurança |
 | [07 — Dados](docs/07-dados.md) | Modelo de dados e script do banco |
 | [08 — Planejamento](docs/08-planejamento.md) | Fatias, tarefas e definição de pronto |
-| [Visão computacional](docs/visao/) | Definição do problema de reconhecer caminhões e o caderno de aprendizado |
+| [TruckML](https://github.com/fagdlacerda/TruckML) | A parte de visão computacional, num repositório próprio (ADR 0009) |
 | [Glossário](docs/glossario.md) | Termos técnicos em linguagem simples |
 
 ## Como rodar localmente
